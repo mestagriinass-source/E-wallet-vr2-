@@ -10,8 +10,7 @@ using namespace std;
 int main()
 {
     BusinessWallet* business = new BusinessWallet("Entreprise", 1000, "MAD");
-    PremiumBusinessWallet* premiumBusiness =
-        new PremiumBusinessWallet("Societe Premium", 2000, "MAD");
+    PremiumBusinessWallet* premiumBusiness =new PremiumBusinessWallet("Societe Premium", 2000, "MAD");
 
     {
         StandardWallet standard("Alice", 1000, "MAD");
